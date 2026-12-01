@@ -137,21 +137,21 @@ export function CreateEmployeeModal({
               <input
                 name="basic_salary"
                 type="number"
-                step="0.01"
+                step="any"
                 min="0"
                 placeholder="0.00"
                 required
               />
             </Field>
             <Field label={`الراتب المتغير / البدلات (${cur()})`}>
-              <input name="variable_salary" type="number" step="0.01" min="0" defaultValue="0" />
+              <input name="variable_salary" type="number" step="any" min="0" defaultValue="0" />
             </Field>
             {!payrollTaxFree() && (
               <Field label="الأجر التأميني (للتأمينات 11% / 18.75%)">
                 <input
                   name="insured_salary"
                   type="number"
-                  step="0.01"
+                  step="any"
                   min="0"
                   placeholder="افتراضي: الأساسي"
                 />
@@ -214,7 +214,7 @@ export function CreateAdvanceModal({
               <input
                 name="amount"
                 type="number"
-                step="0.01"
+                step="any"
                 min="1"
                 placeholder="0.00"
                 required

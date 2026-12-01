@@ -361,7 +361,7 @@ function AssortmentTab({ branchId, branchActive }: { branchId: string; branchAct
                       aria-label={`سعر الفرع: ${r.name}`}
                       type="number"
                       min="0"
-                      step="0.01"
+                      step="any"
                       dir="ltr"
                       disabled={locked || !c.listed}
                       placeholder={String(r.base_sale_price / 100)}

@@ -402,7 +402,7 @@ export function ProductForm({
                 type="number"
                 min="0"
                 max="10000000"
-                step=".01"
+                step="any"
                 required
                 defaultValue={(product?.sale_price || 0) / 100}
               />
@@ -413,7 +413,7 @@ export function ProductForm({
                 type="number"
                 min="0"
                 max="10000000"
-                step=".01"
+                step="any"
                 required
                 defaultValue={(product?.cost_price || 0) / 100}
               />

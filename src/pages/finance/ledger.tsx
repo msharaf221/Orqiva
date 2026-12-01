@@ -2972,7 +2972,7 @@ function OpeningBalancesTab({ canManage }: { canManage: boolean }) {
                         <input
                           className="num"
                           type="number"
-                          step="0.01"
+                          step="any"
                           min="0"
                           value={cashBalances[ca.id] || ''}
                           onChange={(e) =>
@@ -3009,7 +3009,7 @@ function OpeningBalancesTab({ canManage }: { canManage: boolean }) {
                           <input
                             className="num"
                             type="number"
-                            step="0.01"
+                            step="any"
                             min="0"
                             value={customerBalances[c.id] || ''}
                             onChange={(e) =>
@@ -3046,7 +3046,7 @@ function OpeningBalancesTab({ canManage }: { canManage: boolean }) {
                           <input
                             className="num"
                             type="number"
-                            step="0.01"
+                            step="any"
                             min="0"
                             value={supplierBalances[s.id] || ''}
                             onChange={(e) =>
@@ -3163,7 +3163,7 @@ function OpeningBalancesTab({ canManage }: { canManage: boolean }) {
                             <input
                               className="num"
                               type="number"
-                              step="0.01"
+                              step="any"
                               min="0"
                               value={item.unit_cost}
                               onChange={(e) =>
@@ -3251,7 +3251,7 @@ function OpeningBalancesTab({ canManage }: { canManage: boolean }) {
                           <input
                             className="num"
                             type="number"
-                            step="0.01"
+                            step="any"
                             min="0"
                             value={r.debit}
                             onChange={(e) =>
@@ -3268,7 +3268,7 @@ function OpeningBalancesTab({ canManage }: { canManage: boolean }) {
                           <input
                             className="num"
                             type="number"
-                            step="0.01"
+                            step="any"
                             min="0"
                             value={r.credit}
                             onChange={(e) =>

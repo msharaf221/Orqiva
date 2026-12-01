@@ -251,7 +251,7 @@ function OwnerForm({
               type="number"
               min={0}
               max={100}
-              step="0.01"
+              step="any"
               dir="ltr"
               defaultValue={owner ? owner.share_bps / 100 : 100}
             />
@@ -324,7 +324,7 @@ function EntryForm({
             </select>
           </Field>
           <Field label={`المبلغ (${cur()}) *`}>
-            <input name="amount" required type="number" min="0.01" step="0.01" dir="ltr" />
+            <input name="amount" required type="number" min="0.01" step="any" dir="ltr" />
           </Field>
           <div className="form-row">
             <Field label="طريقة الحركة *">
@@ -573,7 +573,7 @@ function DistributionsPanel() {
               type="range"
               min={0}
               max={50}
-              step={0.5}
+              step="any"
               value={reserve}
               onChange={(e) => setReserve(Number(e.target.value))}
               aria-label="نسبة الاحتياطي"
@@ -1040,7 +1040,7 @@ function PayForm({
               type="number"
               min="0.01"
               max={remaining / 100}
-              step="0.01"
+              step="any"
               dir="ltr"
               defaultValue={remaining / 100}
             />

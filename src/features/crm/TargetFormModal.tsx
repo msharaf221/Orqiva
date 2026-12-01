@@ -68,7 +68,7 @@ export function TargetFormModal({
               <input
                 name="target_amount"
                 type="number"
-                step="0.01"
+                step="any"
                 min="1"
                 placeholder="مثال: 100000"
                 required
@@ -79,7 +79,7 @@ export function TargetFormModal({
               <input
                 name="commission_pct"
                 type="number"
-                step="0.1"
+                step="any"
                 min="0"
                 max="100"
                 defaultValue="2.0"

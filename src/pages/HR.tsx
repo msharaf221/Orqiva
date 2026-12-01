@@ -167,7 +167,7 @@ export function CreateEmployeeModalExtended({
               <input
                 name="basic_salary"
                 type="number"
-                step="0.01"
+                step="any"
                 min="0"
                 placeholder="0.00"
                 required
@@ -177,7 +177,7 @@ export function CreateEmployeeModalExtended({
               <input
                 name="variable_salary"
                 type="number"
-                step="0.01"
+                step="any"
                 min="0"
                 placeholder="0.00"
                 defaultValue="0.00"
@@ -188,7 +188,7 @@ export function CreateEmployeeModalExtended({
                 <input
                   name="insured_salary"
                   type="number"
-                  step="0.01"
+                  step="any"
                   min="0"
                   placeholder="افتراضياً نفس الأساسي"
                 />
@@ -319,7 +319,7 @@ export function RecordAttendanceModal({
               <input name="late_minutes" type="number" min="0" defaultValue="0" />
             </Field>
             <Field label="ساعات العمل الإضافي (Overtime)">
-              <input name="overtime_hours" type="number" step="0.5" min="0" defaultValue="0" />
+              <input name="overtime_hours" type="number" step="any" min="0" defaultValue="0" />
             </Field>
           </div>
 

@@ -108,7 +108,7 @@ export function CreateChequeModal({
               <input
                 name="amount"
                 type="number"
-                step="0.01"
+                step="any"
                 min="0.01"
                 placeholder="0.00"
                 required
