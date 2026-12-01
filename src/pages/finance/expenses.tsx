@@ -256,7 +256,7 @@ export function Expenses() {
                   <input
                     name="amount"
                     type="number"
-                    step=".01"
+                    step="any"
                     min=".01"
                     max="10000000"
                     required

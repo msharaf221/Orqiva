@@ -179,10 +179,10 @@ export function CreateBankStatementModal({
 
           <div className="grid two" style={{ marginBottom: '16px' }}>
             <Field label={`الرصيد الافتتاحي (${cur()})`}>
-              <input name="opening_balance" type="number" step="0.01" defaultValue="0" required />
+              <input name="opening_balance" type="number" step="any" defaultValue="0" required />
             </Field>
             <Field label={`الرصيد الختامي (${cur()})`}>
-              <input name="closing_balance" type="number" step="0.01" defaultValue="0" required />
+              <input name="closing_balance" type="number" step="any" defaultValue="0" required />
             </Field>
           </div>
 
@@ -247,7 +247,7 @@ export function CreateBankStatementModal({
                     <td>
                       <input
                         type="number"
-                        step="0.01"
+                        step="any"
                         value={l.amount || ''}
                         onChange={(e) => updateLine(idx, 'amount', parseFloat(e.target.value) || 0)}
                         placeholder="0.00"

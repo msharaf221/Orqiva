@@ -840,7 +840,7 @@ function Editor({ type, existing }: { type: DocType; existing?: Document }) {
                             aria-label="سعر الوحدة"
                             required
                             type="number"
-                            step=".01"
+                            step="any"
                             min="0"
                             max="10000000"
                             value={line.price}
@@ -911,7 +911,7 @@ function Editor({ type, existing }: { type: DocType; existing?: Document }) {
                 type="number"
                 min="0"
                 max={subtotal / 100}
-                step=".01"
+                step="any"
                 required
                 value={discount}
                 onChange={(e) => setDiscount(e.target.value)}
@@ -924,7 +924,7 @@ function Editor({ type, existing }: { type: DocType; existing?: Document }) {
                     type="number"
                     min="0"
                     max="100"
-                    step=".01"
+                    step="any"
                     required
                     value={taxRate}
                     onChange={(e) => setTaxRate(e.target.value)}
@@ -1717,7 +1717,7 @@ export function PaymentForm({
               required
               min="0.01"
               max={(doc.total - doc.paid) / 100}
-              step=".01"
+              step="any"
               defaultValue={(doc.total - doc.paid) / 100}
             />
           </Field>
@@ -2131,7 +2131,7 @@ function LandedCostsModal({ doc, onClose }: { doc: Document; onClose: () => void
                   <input
                     name="amount"
                     type="number"
-                    step="0.01"
+                    step="any"
                     min="0.01"
                     required
                     placeholder="0.00"
@@ -2609,7 +2609,7 @@ function CreatePurchaseOrderModal({
                       <td style={{ width: '150px' }}>
                         <input
                           type="number"
-                          step="0.01"
+                          step="any"
                           min="0"
                           required
                           dir="ltr"
@@ -3108,7 +3108,7 @@ function CreateQuotationModal({
                       <td style={{ width: '150px' }}>
                         <input
                           type="number"
-                          step="0.01"
+                          step="any"
                           min="0"
                           required
                           dir="ltr"
@@ -3163,7 +3163,7 @@ function CreateQuotationModal({
                 الخصم:{' '}
                 <input
                   type="number"
-                  step="0.01"
+                  step="any"
                   min="0"
                   value={discountPounds || ''}
                   onChange={(e) => setDiscountPounds(Math.max(0, parseFloat(e.target.value) || 0))}

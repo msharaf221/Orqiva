@@ -274,7 +274,7 @@ function CompanySettings() {
                   type="number"
                   min="0"
                   max="100"
-                  step=".01"
+                  step="any"
                   required
                   defaultValue={company.tax_rate ? company.tax_rate / 100 : 14}
                 />
@@ -545,7 +545,7 @@ function LoyaltySettings() {
             name="earn_per"
             type="number"
             min="0.01"
-            step=".01"
+            step="any"
             required
             defaultValue={s.earn_per / 100}
           />
@@ -555,7 +555,7 @@ function LoyaltySettings() {
             name="point_value"
             type="number"
             min="0.01"
-            step=".01"
+            step="any"
             required
             defaultValue={s.point_value / 100}
           />

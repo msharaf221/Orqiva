@@ -172,7 +172,7 @@ export function CashAccountModal({
               <input
                 name="initial_balance"
                 type="number"
-                step="0.01"
+                step="any"
                 min="0"
                 defaultValue="0.00"
                 placeholder="0.00"
@@ -301,7 +301,7 @@ export function TransferModal({
               <input
                 name="amount"
                 type="number"
-                step="0.01"
+                step="any"
                 min="0.01"
                 required
                 max={
